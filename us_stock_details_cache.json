@@ -1,0 +1,1578 @@
+{
+  "A": {
+    "exchange": "NYSE",
+    "company_name": "Agilent Technologies, Inc."
+  },
+  "AAL": {
+    "exchange": "NASDAQ",
+    "company_name": "American Airlines Group, Inc."
+  },
+  "AAP": {
+    "exchange": "NYSE",
+    "company_name": "Advance Auto Parts Inc."
+  },
+  "ACGL": {
+    "exchange": "NASDAQ",
+    "company_name": "Arch Capital Group Ltd."
+  },
+  "ACI": {
+    "exchange": "NYSE",
+    "company_name": "Albertsons Companies, Inc."
+  },
+  "ADC": {
+    "exchange": "NYSE",
+    "company_name": "Agree Realty Corporation"
+  },
+  "ADSK": {
+    "exchange": "NASDAQ",
+    "company_name": "Autodesk, Inc."
+  },
+  "AEE": {
+    "exchange": "NYSE",
+    "company_name": "Ameren Corporation"
+  },
+  "AHG": {
+    "exchange": "NASDAQ",
+    "company_name": "Akso Health Group"
+  },
+  "AHR": {
+    "exchange": "NYSE",
+    "company_name": "American Healthcare REIT, Inc."
+  },
+  "AIG": {
+    "exchange": "NYSE",
+    "company_name": "American International Group, Inc. New"
+  },
+  "ALB": {
+    "exchange": "NYSE",
+    "company_name": "Albemarle Corporation"
+  },
+  "ALC": {
+    "exchange": "NYSE",
+    "company_name": "Alcon Inc."
+  },
+  "ALGM": {
+    "exchange": "NASDAQ",
+    "company_name": "Allegro MicroSystems, Inc."
+  },
+  "ALHC": {
+    "exchange": "NASDAQ",
+    "company_name": "Alignment Healthcare, Inc."
+  },
+  "ALK": {
+    "exchange": "NYSE",
+    "company_name": "Alaska Air Group, Inc."
+  },
+  "ALL": {
+    "exchange": "NYSE",
+    "company_name": "Allstate Corporation (The)"
+  },
+  "ALNY": {
+    "exchange": "NASDAQ",
+    "company_name": "Alnylam Pharmaceuticals, Inc."
+  },
+  "AMCR": {
+    "exchange": "NYSE",
+    "company_name": "Amcor plc"
+  },
+  "AME": {
+    "exchange": "NYSE",
+    "company_name": "AMETEK, Inc."
+  },
+  "AMH": {
+    "exchange": "NYSE",
+    "company_name": "American Homes 4 Rent"
+  },
+  "ANF": {
+    "exchange": "NYSE",
+    "company_name": "Abercrombie & Fitch Company"
+  },
+  "ARIS": {
+    "exchange": "NYSE",
+    "company_name": "Aris Mining Corporation"
+  },
+  "ARWR": {
+    "exchange": "NASDAQ",
+    "company_name": "Arrowhead Pharmaceuticals, Inc."
+  },
+  "ATO": {
+    "exchange": "NYSE",
+    "company_name": "Atmos Energy Corporation"
+  },
+  "ATR": {
+    "exchange": "NYSE",
+    "company_name": "AptarGroup, Inc."
+  },
+  "AUB": {
+    "exchange": "NYSE",
+    "company_name": "Atlantic Union Bankshares Corporation"
+  },
+  "AVY": {
+    "exchange": "NYSE",
+    "company_name": "Avery Dennison Corporation"
+  },
+  "AWK": {
+    "exchange": "NYSE",
+    "company_name": "American Water Works Company, Inc."
+  },
+  "AWR": {
+    "exchange": "NYSE",
+    "company_name": "American States Water Company"
+  },
+  "AX": {
+    "exchange": "NYSE",
+    "company_name": "Axos Financial, Inc."
+  },
+  "AXON": {
+    "exchange": "NASDAQ",
+    "company_name": "Axon Enterprise, Inc."
+  },
+  "AZO": {
+    "exchange": "NYSE",
+    "company_name": "AutoZone, Inc."
+  },
+  "BABA": {
+    "exchange": "NYSE",
+    "company_name": "Alibaba Group Holding Limited"
+  },
+  "BALL": {
+    "exchange": "NYSE",
+    "company_name": "Ball Corporation"
+  },
+  "BAX": {
+    "exchange": "NYSE",
+    "company_name": "Baxter International Inc."
+  },
+  "BBY": {
+    "exchange": "NYSE",
+    "company_name": "Best Buy Co., Inc."
+  },
+  "BDX": {
+    "exchange": "NYSE",
+    "company_name": "Becton, Dickinson and Company"
+  },
+  "BEAM": {
+    "exchange": "NASDAQ",
+    "company_name": "Beam Therapeutics Inc."
+  },
+  "BF.B": {
+    "exchange": "NYSE",
+    "company_name": "Brown Forman Inc"
+  },
+  "BIIB": {
+    "exchange": "NASDAQ",
+    "company_name": "Biogen Inc."
+  },
+  "BJ": {
+    "exchange": "NYSE",
+    "company_name": "BJ's Wholesale Club Holdings, Inc."
+  },
+  "BLDR": {
+    "exchange": "NYSE",
+    "company_name": "Builders FirstSource, Inc."
+  },
+  "BMRN": {
+    "exchange": "NASDAQ",
+    "company_name": "BioMarin Pharmaceutical Inc."
+  },
+  "BR": {
+    "exchange": "NYSE",
+    "company_name": "Broadridge Financial Solutions, Inc."
+  },
+  "BRK.A": {
+    "exchange": "NYSE",
+    "company_name": "Berkshire Hathaway Inc."
+  },
+  "BROS": {
+    "exchange": "NYSE",
+    "company_name": "Dutch Bros Inc."
+  },
+  "BRX": {
+    "exchange": "NYSE",
+    "company_name": "Brixmor Property Group Inc."
+  },
+  "BTSG": {
+    "exchange": "NASDAQ",
+    "company_name": "BrightSpring Health Services, Inc."
+  },
+  "BUD": {
+    "exchange": "NYSE",
+    "company_name": "Anheuser-Busch Inbev SA Sponsored"
+  },
+  "BURL": {
+    "exchange": "NYSE",
+    "company_name": "Burlington Stores, Inc."
+  },
+  "BX": {
+    "exchange": "NYSE",
+    "company_name": "Blackstone Inc."
+  },
+  "CAG": {
+    "exchange": "NYSE",
+    "company_name": "ConAgra Brands, Inc."
+  },
+  "CAH": {
+    "exchange": "NYSE",
+    "company_name": "Cardinal Health, Inc."
+  },
+  "CARR": {
+    "exchange": "NYSE",
+    "company_name": "Carrier Global Corporation"
+  },
+  "CATY": {
+    "exchange": "NASDAQ",
+    "company_name": "Cathay General Bancorp"
+  },
+  "CAVA": {
+    "exchange": "NYSE",
+    "company_name": "CAVA Group, Inc."
+  },
+  "CBRE": {
+    "exchange": "NYSE",
+    "company_name": "CBRE Group Inc"
+  },
+  "CCK": {
+    "exchange": "NYSE",
+    "company_name": "Crown Holdings, Inc."
+  },
+  "CDW": {
+    "exchange": "NASDAQ",
+    "company_name": "CDW Corporation"
+  },
+  "CE": {
+    "exchange": "NYSE",
+    "company_name": "Celanese Corporation"
+  },
+  "CEG": {
+    "exchange": "NASDAQ",
+    "company_name": "Constellation Energy Corporation"
+  },
+  "CELH": {
+    "exchange": "NASDAQ",
+    "company_name": "Celsius Holdings, Inc."
+  },
+  "CEVA": {
+    "exchange": "NASDAQ",
+    "company_name": "CEVA, Inc."
+  },
+  "CFG": {
+    "exchange": "NYSE",
+    "company_name": "Citizens Financial Group, Inc."
+  },
+  "CHD": {
+    "exchange": "NYSE",
+    "company_name": "Church & Dwight Company, Inc."
+  },
+  "CHRD": {
+    "exchange": "NASDAQ",
+    "company_name": "Chord Energy Corporation"
+  },
+  "CHRW": {
+    "exchange": "NASDAQ",
+    "company_name": "C.H. Robinson Worldwide, Inc."
+  },
+  "CHTR": {
+    "exchange": "NASDAQ",
+    "company_name": "Charter Communications, Inc."
+  },
+  "CHWY": {
+    "exchange": "NYSE",
+    "company_name": "Chewy, Inc."
+  },
+  "CLF": {
+    "exchange": "NYSE",
+    "company_name": "Cleveland-Cliffs Inc."
+  },
+  "CLOV": {
+    "exchange": "NASDAQ",
+    "company_name": "Clover Health Investments, Corp."
+  },
+  "CLX": {
+    "exchange": "NYSE",
+    "company_name": "Clorox Company (The)"
+  },
+  "CMS": {
+    "exchange": "NYSE",
+    "company_name": "CMS Energy Corporation"
+  },
+  "CNC": {
+    "exchange": "NYSE",
+    "company_name": "Centene Corporation"
+  },
+  "CNI": {
+    "exchange": "NYSE",
+    "company_name": "Canadian National Railway Company"
+  },
+  "CNP": {
+    "exchange": "NYSE",
+    "company_name": "CenterPoint Energy, Inc (Holding Co)"
+  },
+  "COF": {
+    "exchange": "NYSE",
+    "company_name": "Capital One Financial Corporation"
+  },
+  "COKE": {
+    "exchange": "NASDAQ",
+    "company_name": "Coca-Cola Consolidated, Inc."
+  },
+  "COR": {
+    "exchange": "NYSE",
+    "company_name": "Cencora, Inc."
+  },
+  "CP": {
+    "exchange": "NYSE",
+    "company_name": "Canadian Pacific Kansas City Limited"
+  },
+  "CPB": {
+    "exchange": "NASDAQ",
+    "company_name": "The Campbell's Company"
+  },
+  "CPRT": {
+    "exchange": "NASDAQ",
+    "company_name": "Copart, Inc."
+  },
+  "CPT": {
+    "exchange": "NYSE",
+    "company_name": "Camden Property Trust"
+  },
+  "CRH": {
+    "exchange": "NYSE",
+    "company_name": "CRH PLC"
+  },
+  "CRL": {
+    "exchange": "NYSE",
+    "company_name": "Charles River Laboratories International, Inc."
+  },
+  "CROX": {
+    "exchange": "NASDAQ",
+    "company_name": "Crocs, Inc."
+  },
+  "CRUS": {
+    "exchange": "NASDAQ",
+    "company_name": "Cirrus Logic, Inc."
+  },
+  "CSCO": {
+    "exchange": "NASDAQ",
+    "company_name": "Cisco Systems, Inc."
+  },
+  "CSGP": {
+    "exchange": "NASDAQ",
+    "company_name": "CoStar Group, Inc."
+  },
+  "CSX": {
+    "exchange": "NASDAQ",
+    "company_name": "CSX Corporation"
+  },
+  "CTAS": {
+    "exchange": "NASDAQ",
+    "company_name": "Cintas Corporation"
+  },
+  "CUBE": {
+    "exchange": "NYSE",
+    "company_name": "CubeSmart"
+  },
+  "CVNA": {
+    "exchange": "NYSE",
+    "company_name": "Carvana Co."
+  },
+  "CWK": {
+    "exchange": "NYSE",
+    "company_name": "Cushman & Wakefield Ltd."
+  },
+  "CWT": {
+    "exchange": "NYSE",
+    "company_name": "California Water Service Group"
+  },
+  "DAL": {
+    "exchange": "NYSE",
+    "company_name": "Delta Air Lines, Inc."
+  },
+  "DAR": {
+    "exchange": "NYSE",
+    "company_name": "Darling Ingredients Inc."
+  },
+  "DD": {
+    "exchange": "NYSE",
+    "company_name": "DuPont de Nemours, Inc."
+  },
+  "DECK": {
+    "exchange": "NYSE",
+    "company_name": "Deckers Outdoor Corporation"
+  },
+  "DG": {
+    "exchange": "NYSE",
+    "company_name": "Dollar General Corporation"
+  },
+  "DGII": {
+    "exchange": "NASDAQ",
+    "company_name": "Digi International Inc."
+  },
+  "DGX": {
+    "exchange": "NYSE",
+    "company_name": "Quest Diagnostics Incorporated"
+  },
+  "DHI": {
+    "exchange": "NYSE",
+    "company_name": "D.R. Horton, Inc."
+  },
+  "DINO": {
+    "exchange": "NYSE",
+    "company_name": "HF Sinclair Corporation"
+  },
+  "DK": {
+    "exchange": "NYSE",
+    "company_name": "Delek US Holdings, Inc."
+  },
+  "DKS": {
+    "exchange": "NYSE",
+    "company_name": "Dick's Sporting Goods Inc"
+  },
+  "DLTR": {
+    "exchange": "NASDAQ",
+    "company_name": "Dollar Tree, Inc."
+  },
+  "DOC": {
+    "exchange": "NYSE",
+    "company_name": "Healthpeak Properties, Inc."
+  },
+  "DOV": {
+    "exchange": "NYSE",
+    "company_name": "Dover Corporation"
+  },
+  "DRI": {
+    "exchange": "NYSE",
+    "company_name": "Darden Restaurants, Inc."
+  },
+  "DTE": {
+    "exchange": "NYSE",
+    "company_name": "DTE Energy Company"
+  },
+  "DVA": {
+    "exchange": "NYSE",
+    "company_name": "DaVita Inc."
+  },
+  "DVN": {
+    "exchange": "NYSE",
+    "company_name": "Devon Energy Corporation"
+  },
+  "DXCM": {
+    "exchange": "NASDAQ",
+    "company_name": "DexCom, Inc."
+  },
+  "EAT": {
+    "exchange": "NYSE",
+    "company_name": "Brinker International, Inc."
+  },
+  "ECHO": {
+    "exchange": "NASDAQ",
+    "company_name": "EchoStar Corporation"
+  },
+  "ECL": {
+    "exchange": "NYSE",
+    "company_name": "Ecolab Inc."
+  },
+  "ED": {
+    "exchange": "NYSE",
+    "company_name": "Consolidated Edison, Inc."
+  },
+  "EGBN": {
+    "exchange": "NASDAQ",
+    "company_name": "Eagle Bancorp, Inc."
+  },
+  "EGP": {
+    "exchange": "NYSE",
+    "company_name": "EastGroup Properties, Inc."
+  },
+  "EHC": {
+    "exchange": "NYSE",
+    "company_name": "Encompass Health Corporation"
+  },
+  "EIX": {
+    "exchange": "NYSE",
+    "company_name": "Edison International"
+  },
+  "ELS": {
+    "exchange": "NYSE",
+    "company_name": "Equity Lifestyle Properties, Inc."
+  },
+  "ENTG": {
+    "exchange": "NASDAQ",
+    "company_name": "Entegris, Inc."
+  },
+  "EPD": {
+    "exchange": "NYSE",
+    "company_name": "Enterprise Products Partners L.P."
+  },
+  "EQR": {
+    "exchange": "ASX",
+    "company_name": "EQ Resources Limited"
+  },
+  "EQT": {
+    "exchange": "NYSE",
+    "company_name": "EQT Corporation"
+  },
+  "ES": {
+    "exchange": "NYSE",
+    "company_name": "Eversource Energy (D/B/A)"
+  },
+  "ESS": {
+    "exchange": "NYSE",
+    "company_name": "Essex Property Trust, Inc."
+  },
+  "ET": {
+    "exchange": "AMEX",
+    "company_name": "Energy Transfer LP"
+  },
+  "ETR": {
+    "exchange": "NYSE",
+    "company_name": "Entergy Corporation"
+  },
+  "EVRG": {
+    "exchange": "NASDAQ",
+    "company_name": "Evergy, Inc."
+  },
+  "EXE": {
+    "exchange": "NASDAQ",
+    "company_name": "Expand Energy Corporation"
+  },
+  "EXEL": {
+    "exchange": "NASDAQ",
+    "company_name": "Exelixis, Inc."
+  },
+  "EXP": {
+    "exchange": "NYSE",
+    "company_name": "Eagle Materials Inc"
+  },
+  "EXPD": {
+    "exchange": "NYSE",
+    "company_name": "Expeditors International of Washington, Inc."
+  },
+  "EXR": {
+    "exchange": "NYSE",
+    "company_name": "Extra Space Storage Inc"
+  },
+  "FANG": {
+    "exchange": "NASDAQ",
+    "company_name": "Diamondback Energy, Inc."
+  },
+  "FAST": {
+    "exchange": "NASDAQ",
+    "company_name": "Fastenal Company"
+  },
+  "FCNCA": {
+    "exchange": "NASDAQ",
+    "company_name": "First Citizens BancShares, Inc."
+  },
+  "FE": {
+    "exchange": "NYSE",
+    "company_name": "FirstEnergy Corp."
+  },
+  "FIS": {
+    "exchange": "NYSE",
+    "company_name": "Fidelity National Information Services, Inc."
+  },
+  "FITB": {
+    "exchange": "NYSE",
+    "company_name": "Fifth Third Bancorp"
+  },
+  "FIVE": {
+    "exchange": "NASDAQ",
+    "company_name": "Five Below, Inc."
+  },
+  "FIZZ": {
+    "exchange": "NASDAQ",
+    "company_name": "National Beverage Corp."
+  },
+  "FMS": {
+    "exchange": "NYSE",
+    "company_name": "Fresenius Medical Care AG"
+  },
+  "FND": {
+    "exchange": "NYSE",
+    "company_name": "Floor & Decor Holdings, Inc."
+  },
+  "FOX": {
+    "exchange": "NASDAQ",
+    "company_name": "Fox Corporation"
+  },
+  "FOXA": {
+    "exchange": "NASDAQ",
+    "company_name": "Fox Corporation"
+  },
+  "FR": {
+    "exchange": "NYSE",
+    "company_name": "First Industrial Realty Trust, Inc."
+  },
+  "FRT": {
+    "exchange": "NYSE",
+    "company_name": "Federal Realty Investment Trust"
+  },
+  "FTI": {
+    "exchange": "NYSE",
+    "company_name": "TechnipFMC plc"
+  },
+  "FUBO": {
+    "exchange": "NYSE",
+    "company_name": "FuboTV Inc."
+  },
+  "GAP": {
+    "exchange": "NYSE",
+    "company_name": "Gap, Inc. (The)"
+  },
+  "GBCI": {
+    "exchange": "NYSE",
+    "company_name": "Glacier Bancorp, Inc."
+  },
+  "GEHC": {
+    "exchange": "NASDAQ",
+    "company_name": "GE HealthCare Technologies Inc."
+  },
+  "GEV": {
+    "exchange": "NYSE",
+    "company_name": "GE Vernova Inc."
+  },
+  "GLPI": {
+    "exchange": "NASDAQ",
+    "company_name": "Gaming and Leisure Properties, Inc."
+  },
+  "GME": {
+    "exchange": "NYSE",
+    "company_name": "GameStop Corporation"
+  },
+  "GOOG": {
+    "exchange": "NASDAQ",
+    "company_name": "Alphabet Inc."
+  },
+  "GPC": {
+    "exchange": "NYSE",
+    "company_name": "Genuine Parts Company"
+  },
+  "GPK": {
+    "exchange": "NYSE",
+    "company_name": "Graphic Packaging Holding Company"
+  },
+  "GRMN": {
+    "exchange": "NYSE",
+    "company_name": "Garmin Ltd."
+  },
+  "GXO": {
+    "exchange": "NYSE",
+    "company_name": "GXO Logistics, Inc."
+  },
+  "H": {
+    "exchange": "NYSE",
+    "company_name": "Hyatt Hotels Corporation"
+  },
+  "HBAN": {
+    "exchange": "NASDAQ",
+    "company_name": "Huntington Bancshares Incorporated"
+  },
+  "HCA": {
+    "exchange": "NYSE",
+    "company_name": "HCA Healthcare, Inc."
+  },
+  "HCI": {
+    "exchange": "NYSE",
+    "company_name": "HCI Group, Inc."
+  },
+  "HE": {
+    "exchange": "NYSE",
+    "company_name": "Hawaiian Electric Industries, Inc."
+  },
+  "HEI": {
+    "exchange": "NYSE",
+    "company_name": "Heico Corporation"
+  },
+  "HLN": {
+    "exchange": "NYSE",
+    "company_name": "Haleon plc"
+  },
+  "HNGE": {
+    "exchange": "NYSE",
+    "company_name": "Hinge Health, Inc."
+  },
+  "HONA": {
+    "exchange": "NASDAQ",
+    "company_name": "Honeywell Aerospace Inc."
+  },
+  "HP": {
+    "exchange": "NYSE",
+    "company_name": "Helmerich & Payne, Inc."
+  },
+  "HPE": {
+    "exchange": "NYSE",
+    "company_name": "Hewlett Packard Enterprise Company"
+  },
+  "HQY": {
+    "exchange": "NASDAQ",
+    "company_name": "HealthEquity, Inc."
+  },
+  "HRL": {
+    "exchange": "NYSE",
+    "company_name": "Hormel Foods Corporation"
+  },
+  "HSIC": {
+    "exchange": "NASDAQ",
+    "company_name": "Henry Schein, Inc."
+  },
+  "HUN": {
+    "exchange": "NYSE",
+    "company_name": "Huntsman Corporation"
+  },
+  "HWM": {
+    "exchange": "NYSE",
+    "company_name": "Howmet Aerospace Inc."
+  },
+  "IBKR": {
+    "exchange": "NASDAQ",
+    "company_name": "Interactive Brokers Group, Inc."
+  },
+  "IDA": {
+    "exchange": "NYSE",
+    "company_name": "IDACORP, Inc."
+  },
+  "IDXX": {
+    "exchange": "NASDAQ",
+    "company_name": "IDEXX Laboratories, Inc."
+  },
+  "IEX": {
+    "exchange": "NYSE",
+    "company_name": "IDEX Corporation"
+  },
+  "IFF": {
+    "exchange": "NYSE",
+    "company_name": "International Flavors & Fragrances, Inc."
+  },
+  "ILMN": {
+    "exchange": "NASDAQ",
+    "company_name": "Illumina, Inc."
+  },
+  "IMKTA": {
+    "exchange": "NASDAQ",
+    "company_name": "Ingles Markets, Incorporated"
+  },
+  "INCY": {
+    "exchange": "NASDAQ",
+    "company_name": "Incyte Corporation"
+  },
+  "INVH": {
+    "exchange": "NYSE",
+    "company_name": "Invitation Homes Inc."
+  },
+  "IONS": {
+    "exchange": "NASDAQ",
+    "company_name": "Ionis Pharmaceuticals, Inc."
+  },
+  "IP": {
+    "exchange": "NYSE",
+    "company_name": "International Paper Company"
+  },
+  "IQV": {
+    "exchange": "NYSE",
+    "company_name": "IQVIA Holdings, Inc."
+  },
+  "IR": {
+    "exchange": "NYSE",
+    "company_name": "Ingersoll Rand Inc."
+  },
+  "IRM": {
+    "exchange": "NYSE",
+    "company_name": "Iron Mountain Incorporated (Delaware)"
+  },
+  "IRTC": {
+    "exchange": "NASDAQ",
+    "company_name": "iRhythm Holdings, Inc."
+  },
+  "JBHT": {
+    "exchange": "NASDAQ",
+    "company_name": "J.B. Hunt Transport Services, Inc."
+  },
+  "JBLU": {
+    "exchange": "NASDAQ",
+    "company_name": "JetBlue Airways Corporation"
+  },
+  "JCI": {
+    "exchange": "NYSE",
+    "company_name": "Johnson Controls International plc"
+  },
+  "JHX": {
+    "exchange": "NYSE",
+    "company_name": "James Hardie Industries plc."
+  },
+  "JLL": {
+    "exchange": "NYSE",
+    "company_name": "Jones Lang LaSalle Incorporated"
+  },
+  "KBH": {
+    "exchange": "NYSE",
+    "company_name": "KB Home"
+  },
+  "KDP": {
+    "exchange": "NASDAQ",
+    "company_name": "Keurig Dr Pepper Inc."
+  },
+  "KEY": {
+    "exchange": "NYSE",
+    "company_name": "KeyCorp"
+  },
+  "KHC": {
+    "exchange": "NYSE",
+    "company_name": "The Kraft Heinz Company"
+  },
+  "KIM": {
+    "exchange": "NYSE",
+    "company_name": "Kimco Realty Corporation (HC)"
+  },
+  "KLIC": {
+    "exchange": "NASDAQ",
+    "company_name": "Kulicke and Soffa Industries, Inc."
+  },
+  "KMI": {
+    "exchange": "NYSE",
+    "company_name": "Kinder Morgan, Inc."
+  },
+  "KNSL": {
+    "exchange": "NYSE",
+    "company_name": "Kinsale Capital Group, Inc."
+  },
+  "KR": {
+    "exchange": "NYSE",
+    "company_name": "Kroger Company (The)"
+  },
+  "KVUE": {
+    "exchange": "NYSE",
+    "company_name": "Kenvue Inc."
+  },
+  "LAMR": {
+    "exchange": "NASDAQ",
+    "company_name": "Lamar Advertising Company"
+  },
+  "LDOS": {
+    "exchange": "NYSE",
+    "company_name": "Leidos Holdings, Inc."
+  },
+  "LEN": {
+    "exchange": "NYSE",
+    "company_name": "Lennar Corporation"
+  },
+  "LH": {
+    "exchange": "NYSE",
+    "company_name": "Labcorp Holdings Inc."
+  },
+  "LHX": {
+    "exchange": "NYSE",
+    "company_name": "L3Harris Technologies, Inc."
+  },
+  "LINE": {
+    "exchange": "NASDAQ",
+    "company_name": "Lineage, Inc."
+  },
+  "LNG": {
+    "exchange": "NYSE",
+    "company_name": "Cheniere Energy, Inc."
+  },
+  "LNT": {
+    "exchange": "NASDAQ",
+    "company_name": "Alliant Energy Corporation"
+  },
+  "LSCC": {
+    "exchange": "NASDAQ",
+    "company_name": "Lattice Semiconductor Corporation"
+  },
+  "LUMN": {
+    "exchange": "NASDAQ",
+    "company_name": "Lumen Technologies, Inc."
+  },
+  "LUV": {
+    "exchange": "NYSE",
+    "company_name": "Southwest Airlines Company"
+  },
+  "LW": {
+    "exchange": "NYSE",
+    "company_name": "Lamb Weston Holdings, Inc."
+  },
+  "LYB": {
+    "exchange": "NYSE",
+    "company_name": "LyondellBasell Industries NV"
+  },
+  "LYV": {
+    "exchange": "NYSE",
+    "company_name": "Live Nation Entertainment, Inc."
+  },
+  "MAA": {
+    "exchange": "NYSE",
+    "company_name": "Mid-America Apartment Communities, Inc."
+  },
+  "MANH": {
+    "exchange": "NASDAQ",
+    "company_name": "Manhattan Associates, Inc."
+  },
+  "MAS": {
+    "exchange": "NYSE",
+    "company_name": "Masco Corporation"
+  },
+  "MCK": {
+    "exchange": "NYSE",
+    "company_name": "McKesson Corporation"
+  },
+  "MDLN": {
+    "exchange": "NASDAQ",
+    "company_name": "Medline Inc."
+  },
+  "MET": {
+    "exchange": "NYSE",
+    "company_name": "MetLife, Inc."
+  },
+  "MGEE": {
+    "exchange": "NASDAQ",
+    "company_name": "MGE Energy Inc."
+  },
+  "MHO": {
+    "exchange": "NYSE",
+    "company_name": "M/I Homes, Inc."
+  },
+  "MKC": {
+    "exchange": "NYSE",
+    "company_name": "McCormick & Company, Incorporated"
+  },
+  "MLM": {
+    "exchange": "NYSE",
+    "company_name": "Martin Marietta Materials, Inc."
+  },
+  "MOH": {
+    "exchange": "NYSE",
+    "company_name": "Molina Healthcare Inc"
+  },
+  "MPLX": {
+    "exchange": "NYSE",
+    "company_name": "MPLX LP"
+  },
+  "MPWR": {
+    "exchange": "NASDAQ",
+    "company_name": "Monolithic Power Systems, Inc."
+  },
+  "MRVL": {
+    "exchange": "NASDAQ",
+    "company_name": "Marvell Technology, Inc."
+  },
+  "MTB": {
+    "exchange": "NYSE",
+    "company_name": "M&T Bank Corporation"
+  },
+  "MTCH": {
+    "exchange": "NASDAQ",
+    "company_name": "Match Group, Inc."
+  },
+  "MTH": {
+    "exchange": "NYSE",
+    "company_name": "Meritage Homes Corporation"
+  },
+  "NBIX": {
+    "exchange": "NASDAQ",
+    "company_name": "Neurocrine Biosciences, Inc."
+  },
+  "NDAQ": {
+    "exchange": "NASDAQ",
+    "company_name": "Nasdaq, Inc."
+  },
+  "NFG": {
+    "exchange": "NYSE",
+    "company_name": "National Fuel Gas Company"
+  },
+  "NGG": {
+    "exchange": "NYSE",
+    "company_name": "National Grid Transco, PLC National Grid PLC (NEW)"
+  },
+  "NI": {
+    "exchange": "NYSE",
+    "company_name": "NiSource Inc"
+  },
+  "NIC": {
+    "exchange": "NYSE",
+    "company_name": "Nicolet Bankshares Inc."
+  },
+  "NMRK": {
+    "exchange": "NASDAQ",
+    "company_name": "Newmark Group, Inc."
+  },
+  "NNN": {
+    "exchange": "NYSE",
+    "company_name": "NNN REIT, Inc."
+  },
+  "NOV": {
+    "exchange": "NYSE",
+    "company_name": "NOV Inc."
+  },
+  "NRG": {
+    "exchange": "NYSE",
+    "company_name": "NRG Energy, Inc."
+  },
+  "NSC": {
+    "exchange": "NYSE",
+    "company_name": "Norfolk Southern Corporation"
+  },
+  "NTAP": {
+    "exchange": "NASDAQ",
+    "company_name": "NetApp, Inc."
+  },
+  "NTLA": {
+    "exchange": "NASDAQ",
+    "company_name": "Intellia Therapeutics, Inc."
+  },
+  "NTRA": {
+    "exchange": "NASDAQ",
+    "company_name": "Natera, Inc."
+  },
+  "NVR": {
+    "exchange": "NYSE",
+    "company_name": "NVR, Inc."
+  },
+  "NVS": {
+    "exchange": "NYSE",
+    "company_name": "Novartis AG"
+  },
+  "NWE": {
+    "exchange": "NASDAQ",
+    "company_name": "NorthWestern Energy Group, Inc."
+  },
+  "NWSA": {
+    "exchange": "NASDAQ",
+    "company_name": "News Corporation"
+  },
+  "NXST": {
+    "exchange": "NASDAQ",
+    "company_name": "Nexstar Media Group, Inc."
+  },
+  "ODFL": {
+    "exchange": "NASDAQ",
+    "company_name": "Old Dominion Freight Line, Inc."
+  },
+  "OGE": {
+    "exchange": "NYSE",
+    "company_name": "OGE Energy Corp"
+  },
+  "OGS": {
+    "exchange": "NYSE",
+    "company_name": "ONE Gas, Inc."
+  },
+  "OHI": {
+    "exchange": "NYSE",
+    "company_name": "Omega Healthcare Investors, Inc."
+  },
+  "OKE": {
+    "exchange": "NYSE",
+    "company_name": "ONEOK, Inc."
+  },
+  "OKLO": {
+    "exchange": "NYSE",
+    "company_name": "Oklo Inc."
+  },
+  "OLN": {
+    "exchange": "NYSE",
+    "company_name": "Olin Corporation"
+  },
+  "OMC": {
+    "exchange": "NYSE",
+    "company_name": "Omnicom Group Inc."
+  },
+  "ON": {
+    "exchange": "NASDAQ",
+    "company_name": "ON Semiconductor Corporation"
+  },
+  "ONTO": {
+    "exchange": "NYSE",
+    "company_name": "Onto Innovation Inc."
+  },
+  "ORLY": {
+    "exchange": "NASDAQ",
+    "company_name": "O'Reilly Automotive, Inc."
+  },
+  "OSCR": {
+    "exchange": "NYSE",
+    "company_name": "Oscar Health, Inc."
+  },
+  "OTIS": {
+    "exchange": "NYSE",
+    "company_name": "Otis Worldwide Corporation"
+  },
+  "PAR": {
+    "exchange": "NYSE",
+    "company_name": "PAR Technology Corporation"
+  },
+  "PAYC": {
+    "exchange": "NYSE",
+    "company_name": "Paycom Software, Inc."
+  },
+  "PBF": {
+    "exchange": "NYSE",
+    "company_name": "PBF Energy Inc."
+  },
+  "PDD": {
+    "exchange": "NASDAQ",
+    "company_name": "PDD Holdings Inc."
+  },
+  "PECO": {
+    "exchange": "NASDAQ",
+    "company_name": "Phillips Edison & Company, Inc."
+  },
+  "PEG": {
+    "exchange": "NYSE",
+    "company_name": "Public Service Enterprise Group Incorporated"
+  },
+  "PEN": {
+    "exchange": "NYSE",
+    "company_name": "Penumbra, Inc."
+  },
+  "PFBC": {
+    "exchange": "NASDAQ",
+    "company_name": "Preferred Bank"
+  },
+  "PGNY": {
+    "exchange": "NASDAQ",
+    "company_name": "Progyny, Inc."
+  },
+  "PHM": {
+    "exchange": "NYSE",
+    "company_name": "PulteGroup, Inc."
+  },
+  "PINS": {
+    "exchange": "NYSE",
+    "company_name": "Pinterest, Inc."
+  },
+  "PKG": {
+    "exchange": "NYSE",
+    "company_name": "Packaging Corporation of America"
+  },
+  "PLMR": {
+    "exchange": "NASDAQ",
+    "company_name": "Palomar Holdings, Inc."
+  },
+  "PLTK": {
+    "exchange": "NASDAQ",
+    "company_name": "Playtika Holding Corp."
+  },
+  "PNFP": {
+    "exchange": "NYSE",
+    "company_name": "Pinnacle Financial Partners, Inc."
+  },
+  "PNW": {
+    "exchange": "NYSE",
+    "company_name": "Pinnacle West Capital Corporation"
+  },
+  "PODD": {
+    "exchange": "NASDAQ",
+    "company_name": "Insulet Corporation"
+  },
+  "POR": {
+    "exchange": "NYSE",
+    "company_name": "Portland General Electric Co"
+  },
+  "POST": {
+    "exchange": "NYSE",
+    "company_name": "Post Holdings, Inc."
+  },
+  "PPC": {
+    "exchange": "NASDAQ",
+    "company_name": "Pilgrim's Pride Corporation"
+  },
+  "PPG": {
+    "exchange": "NYSE",
+    "company_name": "PPG Industries, Inc."
+  },
+  "PPL": {
+    "exchange": "NYSE",
+    "company_name": "PPL Corporation"
+  },
+  "PRU": {
+    "exchange": "NYSE",
+    "company_name": "Prudential Financial, Inc."
+  },
+  "PSMT": {
+    "exchange": "NASDAQ",
+    "company_name": "PriceSmart, Inc."
+  },
+  "PTLO": {
+    "exchange": "NASDAQ",
+    "company_name": "Portillo's Inc."
+  },
+  "PWR": {
+    "exchange": "NYSE",
+    "company_name": "Quanta Services, Inc."
+  },
+  "QRVO": {
+    "exchange": "BMV",
+    "company_name": "Qorvo, Inc."
+  },
+  "RACE": {
+    "exchange": "NYSE",
+    "company_name": "Ferrari N.V."
+  },
+  "RARE": {
+    "exchange": "NASDAQ",
+    "company_name": "Ultragenyx Pharmaceutical Inc."
+  },
+  "RCL": {
+    "exchange": "NYSE",
+    "company_name": "Royal Caribbean Cruises Ltd."
+  },
+  "REG": {
+    "exchange": "NASDAQ",
+    "company_name": "Regency Centers Corporation"
+  },
+  "REXR": {
+    "exchange": "NYSE",
+    "company_name": "Rexford Industrial Realty, Inc."
+  },
+  "RF": {
+    "exchange": "NYSE",
+    "company_name": "Regions Financial Corporation"
+  },
+  "RJF": {
+    "exchange": "NYSE",
+    "company_name": "Raymond James Financial, Inc."
+  },
+  "RMD": {
+    "exchange": "NYSE",
+    "company_name": "ResMed Inc."
+  },
+  "ROKU": {
+    "exchange": "NASDAQ",
+    "company_name": "Roku, Inc."
+  },
+  "ROST": {
+    "exchange": "NASDAQ",
+    "company_name": "Ross Stores, Inc."
+  },
+  "RS": {
+    "exchange": "NYSE",
+    "company_name": "Reliance, Inc."
+  },
+  "RSG": {
+    "exchange": "NYSE",
+    "company_name": "Republic Services, Inc."
+  },
+  "S": {
+    "exchange": "NYSE",
+    "company_name": "SentinelOne, Inc."
+  },
+  "SAM": {
+    "exchange": "NYSE",
+    "company_name": "Boston Beer Company, Inc. (The)"
+  },
+  "SBAC": {
+    "exchange": "NASDAQ",
+    "company_name": "SBA Communications Corporation"
+  },
+  "SBGI": {
+    "exchange": "NASDAQ",
+    "company_name": "Sinclair, Inc."
+  },
+  "SCCO": {
+    "exchange": "NYSE",
+    "company_name": "Southern Copper Corporation"
+  },
+  "SFM": {
+    "exchange": "NASDAQ",
+    "company_name": "Sprouts Farmers Market, Inc."
+  },
+  "SHAK": {
+    "exchange": "NYSE",
+    "company_name": "Shake Shack, Inc."
+  },
+  "SITM": {
+    "exchange": "NASDAQ",
+    "company_name": "SiTime Corporation"
+  },
+  "SJM": {
+    "exchange": "NYSE",
+    "company_name": "The J.M. Smucker Company"
+  },
+  "SJW": {
+    "exchange": "SET",
+    "company_name": "SCGJWD Logistics Public Company Limited"
+  },
+  "SLGN": {
+    "exchange": "NYSE",
+    "company_name": "Silgan Holdings Inc."
+  },
+  "SNAP": {
+    "exchange": "NYSE",
+    "company_name": "Snap Inc."
+  },
+  "SNDK": {
+    "exchange": "NASDAQ",
+    "company_name": "Sandisk Corporation"
+  },
+  "SON": {
+    "exchange": "NYSE",
+    "company_name": "Sonoco Products Company"
+  },
+  "SPCX": {
+    "exchange": "NASDAQ",
+    "company_name": "Space Exploration Technologies Corp"
+  },
+  "SPSC": {
+    "exchange": "NASDAQ",
+    "company_name": "SPS Commerce, Inc."
+  },
+  "SR": {
+    "exchange": "NYSE",
+    "company_name": "Spire Inc."
+  },
+  "SRE": {
+    "exchange": "NYSE",
+    "company_name": "DBA Sempra"
+  },
+  "SRPT": {
+    "exchange": "NASDAQ",
+    "company_name": "Sarepta Therapeutics, Inc."
+  },
+  "SSB": {
+    "exchange": "NYSE",
+    "company_name": "SouthState Bank Corporation"
+  },
+  "STLD": {
+    "exchange": "NASDAQ",
+    "company_name": "Steel Dynamics, Inc."
+  },
+  "STZ": {
+    "exchange": "NYSE",
+    "company_name": "Constellation Brands, Inc."
+  },
+  "SUI": {
+    "exchange": "NYSE",
+    "company_name": "Sun Communities, Inc."
+  },
+  "SUN": {
+    "exchange": "AMEX",
+    "company_name": "Sunoco LP"
+  },
+  "SWKS": {
+    "exchange": "NASDAQ",
+    "company_name": "Skyworks Solutions, Inc."
+  },
+  "SWX": {
+    "exchange": "NYSE",
+    "company_name": "Southwest Gas Holdings, Inc."
+  },
+  "SYF": {
+    "exchange": "NYSE",
+    "company_name": "Synchrony Financial"
+  },
+  "TAK": {
+    "exchange": "NYSE",
+    "company_name": "Takeda Pharmaceutical Company Limited"
+  },
+  "TAP": {
+    "exchange": "NYSE",
+    "company_name": "Molson Coors Beverage Company"
+  },
+  "TDG": {
+    "exchange": "NYSE",
+    "company_name": "Transdigm Group Inc."
+  },
+  "TDS": {
+    "exchange": "NYSE",
+    "company_name": "Telephone and Data Systems, Inc."
+  },
+  "TEM": {
+    "exchange": "NASDAQ",
+    "company_name": "Tempus AI, Inc."
+  },
+  "TER": {
+    "exchange": "NASDAQ",
+    "company_name": "Teradyne, Inc."
+  },
+  "TEVA": {
+    "exchange": "NYSE",
+    "company_name": "Teva Pharmaceutical Industries Limited"
+  },
+  "THC": {
+    "exchange": "NYSE",
+    "company_name": "Tenet Healthcare Corporation"
+  },
+  "TJX": {
+    "exchange": "NYSE",
+    "company_name": "TJX Companies, Inc. (The)"
+  },
+  "TKO": {
+    "exchange": "NYSE",
+    "company_name": "TKO Group Holdings, Inc."
+  },
+  "TLN": {
+    "exchange": "NASDAQ",
+    "company_name": "Talen Energy Corporation"
+  },
+  "TM": {
+    "exchange": "NYSE",
+    "company_name": "Toyota Motor Corporation"
+  },
+  "TOL": {
+    "exchange": "NYSE",
+    "company_name": "Toll Brothers, Inc."
+  },
+  "TPL": {
+    "exchange": "NYSE",
+    "company_name": "Texas Pacific Land Corporation"
+  },
+  "TRGP": {
+    "exchange": "NYSE",
+    "company_name": "Targa Resources, Inc."
+  },
+  "TSCO": {
+    "exchange": "NASDAQ",
+    "company_name": "Tractor Supply Company"
+  },
+  "TSN": {
+    "exchange": "NYSE",
+    "company_name": "Tyson Foods, Inc."
+  },
+  "TT": {
+    "exchange": "NYSE",
+    "company_name": "Trane Technologies plc"
+  },
+  "TTWO": {
+    "exchange": "NASDAQ",
+    "company_name": "Take-Two Interactive Software, Inc."
+  },
+  "TWLO": {
+    "exchange": "NYSE",
+    "company_name": "Twilio Inc."
+  },
+  "TXRH": {
+    "exchange": "NASDAQ",
+    "company_name": "Texas Roadhouse, Inc."
+  },
+  "TXT": {
+    "exchange": "NYSE",
+    "company_name": "Textron Inc."
+  },
+  "TYL": {
+    "exchange": "NYSE",
+    "company_name": "Tyler Technologies, Inc."
+  },
+  "UAL": {
+    "exchange": "NASDAQ",
+    "company_name": "United Airlines Holdings, Inc."
+  },
+  "UDR": {
+    "exchange": "NYSE",
+    "company_name": "UDR, Inc."
+  },
+  "UGI": {
+    "exchange": "NYSE",
+    "company_name": "UGI Corporation"
+  },
+  "ULTA": {
+    "exchange": "NASDAQ",
+    "company_name": "Ulta Beauty, Inc."
+  },
+  "URBN": {
+    "exchange": "NASDAQ",
+    "company_name": "Urban Outfitters, Inc."
+  },
+  "URI": {
+    "exchange": "NYSE",
+    "company_name": "United Rentals, Inc."
+  },
+  "UTHR": {
+    "exchange": "NASDAQ",
+    "company_name": "United Therapeutics Corporation"
+  },
+  "VEEV": {
+    "exchange": "NYSE",
+    "company_name": "Veeva Systems Inc."
+  },
+  "VMC": {
+    "exchange": "NYSE",
+    "company_name": "Vulcan Materials Company (Holding Company)"
+  },
+  "VMRK": {
+    "exchange": "NYSE",
+    "company_name": "Vivmark Residential"
+  },
+  "VST": {
+    "exchange": "NYSE",
+    "company_name": "Vistra Corp."
+  },
+  "VTR": {
+    "exchange": "NYSE",
+    "company_name": "Ventas, Inc."
+  },
+  "W": {
+    "exchange": "NYSE",
+    "company_name": "Wayfair Inc."
+  },
+  "WAB": {
+    "exchange": "NYSE",
+    "company_name": "Westinghouse Air Brake Technologies Corporation"
+  },
+  "WAL": {
+    "exchange": "NYSE",
+    "company_name": "Western Alliance Bancorporation"
+  },
+  "WAT": {
+    "exchange": "NYSE",
+    "company_name": "Waters Corporation"
+  },
+  "WEC": {
+    "exchange": "NYSE",
+    "company_name": "WEC Energy Group, Inc."
+  },
+  "WFG": {
+    "exchange": "NYSE",
+    "company_name": "West Fraser Timber Co. Ltd"
+  },
+  "WFRD": {
+    "exchange": "NASDAQ",
+    "company_name": "Weatherford International plc"
+  },
+  "WH": {
+    "exchange": "NYSE",
+    "company_name": "Wyndham Hotels & Resorts, Inc."
+  },
+  "WING": {
+    "exchange": "NASDAQ",
+    "company_name": "Wingstop Inc."
+  },
+  "WM": {
+    "exchange": "NYSE",
+    "company_name": "Waste Management, Inc."
+  },
+  "WMB": {
+    "exchange": "NYSE",
+    "company_name": "Williams Companies, Inc. (The)"
+  },
+  "WMG": {
+    "exchange": "NASDAQ",
+    "company_name": "Warner Music Group Corp."
+  },
+  "WMK": {
+    "exchange": "NYSE",
+    "company_name": "Weis Markets, Inc."
+  },
+  "WTRG": {
+    "exchange": "NYSE",
+    "company_name": "Essential Utilities, Inc."
+  },
+  "WY": {
+    "exchange": "NYSE",
+    "company_name": "Weyerhaeuser Company"
+  },
+  "XEL": {
+    "exchange": "NASDAQ",
+    "company_name": "Xcel Energy Inc."
+  },
+  "XYL": {
+    "exchange": "NYSE",
+    "company_name": "Xylem Inc."
+  },
+  "YELP": {
+    "exchange": "NYSE",
+    "company_name": "Yelp Inc."
+  },
+  "ZBH": {
+    "exchange": "NYSE",
+    "company_name": "Zimmer Biomet Holdings, Inc."
+  }
+}

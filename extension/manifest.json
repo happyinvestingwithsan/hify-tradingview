@@ -1,0 +1,106 @@
+{
+  "manifest_version": 3,
+  "name": "HIFY Nexus Pro for TradingView & Screener",
+  "version": "1.9.0",
+  "description": "TradingView watchlists, financial visualizer & valuation tools for Indian and US equities across Screener & StockAnalysis.",
+  "permissions": ["storage", "scripting", "alarms"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "host_permissions": [
+    "https://securetoken.googleapis.com/*",
+    "https://*.tradingview.com/*",
+    "https://tradingview.com/*",
+    "https://*.screener.in/*",
+    "https://screener.in/*",
+    "https://*.happy-investing.in/*",
+    "https://happy-investing.in/*",
+    "https://*.stockresearch.app/*",
+    "https://stockresearch.app/*",
+    "https://*.stockanalysis.com/*",
+    "https://stockanalysis.com/*",
+    "https://*.roic.ai/*",
+    "https://roic.ai/*",
+    "https://*.vcpscanner.com/*",
+    "https://vcpscanner.com/*",
+    "https://*.run.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.tradingview.com/chart*",
+        "https://tradingview.com/chart*"
+      ],
+      "js": ["tv_main_bridge.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.tradingview.com/chart*",
+        "https://tradingview.com/chart*"
+      ],
+      "js": ["config.js", "content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.screener.in/*",
+        "https://screener.in/*"
+      ],
+      "js": ["config.js", "chart.min.js", "screener_content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.happy-investing.in/*",
+        "https://happy-investing.in/*"
+      ],
+      "js": ["config.js", "hify_bridge.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.stockanalysis.com/stocks/*",
+        "https://stockanalysis.com/stocks/*",
+        "https://*.roic.ai/*",
+        "https://roic.ai/*"
+      ],
+      "js": ["us_financials_content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.stockresearch.app/stocks/*",
+        "https://stockresearch.app/stocks/*"
+      ],
+      "js": ["stockresearch_content.js"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://*.vcpscanner.com/*",
+        "https://vcpscanner.com/*"
+      ],
+      "js": ["config.js", "vcpscanner_content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "options_ui": {
+    "page": "popup.html",
+    "open_in_tab": false
+  }
+}

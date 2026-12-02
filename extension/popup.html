@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HIFY Nexus Pro Settings</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { 
+            width: 320px; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; 
+            padding: 14px; 
+            background: #FAFAF8; 
+            color: #18181B; 
+            margin: 0; 
+            -webkit-font-smoothing: antialiased;
+        }
+        .header { 
+            display: flex; 
+            align-items: center; 
+            justify-content: space-between; 
+            border-bottom: 1px solid #E4E4E7; 
+            padding-bottom: 10px; 
+            margin-bottom: 12px; 
+        }
+        .header h3 { 
+            margin: 0; 
+            font-size: 14px; 
+            font-weight: 800; 
+            color: #18181B; 
+            letter-spacing: -0.2px;
+        }
+        .version-badge {
+            font-size: 10px; 
+            font-weight: 700; 
+            color: #8E6C20; 
+            background: #FDF8E7; 
+            border: 1px solid #E6D29F; 
+            border-radius: 4px; 
+            padding: 1px 5px; 
+            letter-spacing: 0.2px;
+        }
+        .badge { 
+            font-size: 10px; 
+            font-weight: 700; 
+            padding: 2px 8px; 
+            border-radius: 9999px; 
+            text-transform: uppercase; 
+            letter-spacing: 0.05em; 
+        }
+        .badge-active { background: #DCFCE7; color: #15803D; border: 1px solid #BBF7D0; }
+        .badge-expired { background: #FEE2E2; color: #B91C1C; border: 1px solid #FECACA; }
+        .badge-unlinked { background: #FEF3C7; color: #B45309; border: 1px solid #FDE68A; }
+        .badge-displaced { background: #FEF2F2; color: #DC2626; border: 1px solid #F87171; }
+        .badge-offline { background: #FEF3C7; color: #D97706; border: 1px solid #FCD34D; }
+        
+        .account-card { 
+            background: #FFFFFF; 
+            border: 1px solid #E4E4E7; 
+            border-radius: 10px; 
+            padding: 12px; 
+            margin-bottom: 14px; 
+            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+        }
+        .account-card .email { 
+            font-size: 12px; 
+            font-weight: 600; 
+            color: #27272A; 
+            word-break: break-all; 
+            margin-bottom: 6px; 
+        }
+        .account-card .meta { 
+            font-size: 11px; 
+            color: #71717A; 
+            margin-bottom: 8px; 
+            display: flex; 
+            justify-content: space-between; 
+        }
+        
+        /* Cloud Sync Pill */
+        .sync-card { 
+            background: #F8FAFC; 
+            border: 1px solid #E2E8F0; 
+            border-radius: 8px; 
+            padding: 8px 10px; 
+            margin-bottom: 10px; 
+            display: flex; 
+            justify-content: space-between; 
+            align-items: center; 
+        }
+        .sync-info { 
+            font-size: 11px; 
+            color: #334155; 
+            display: flex; 
+            align-items: center; 
+            gap: 6px; 
+            font-weight: 500;
+        }
+        .sync-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #C8A951;
+            flex-shrink: 0;
+        }
+        .sync-btn { 
+            background: #FFFFFF; 
+            color: #1E293B; 
+            border: 1px solid #CBD5E1; 
+            padding: 4px 8px; 
+            border-radius: 5px; 
+            font-size: 10px; 
+            font-weight: 700; 
+            cursor: pointer; 
+            transition: all 0.15s ease;
+        }
+        .sync-btn:hover:not(:disabled) { 
+            background: #F1F5F9; 
+            border-color: #94A3B8;
+        }
+        .sync-btn:disabled {
+            cursor: not-allowed;
+            opacity: 0.6;
+        }
+
+        .section-title { 
+            font-size: 11px; 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 0.05em; 
+            color: #71717A; 
+            margin: 14px 0 8px 0; 
+        }
+        .row { 
+            display: flex; 
+            justify-content: space-between; 
+            margin-bottom: 6px; 
+            align-items: center; 
+        }
+        label { 
+            font-size: 12px; 
+            color: #3F3F46; 
+            font-weight: 500;
+        }
+        input[type=number] { 
+            width: 70px; 
+            padding: 4px 6px; 
+            border: 1px solid #D4D4D8; 
+            border-radius: 5px; 
+            font-size: 12px; 
+            text-align: right; 
+            background: #FFFFFF;
+            color: #18181B;
+            outline: none;
+            transition: border-color 0.15s, box-shadow 0.15s;
+        }
+        input[type=number]:focus {
+            border-color: #C8A951;
+            box-shadow: 0 0 0 2px rgba(200, 169, 81, 0.2);
+        }
+
+        .btn-group { 
+            display: flex; 
+            gap: 8px; 
+            margin-top: 14px; 
+        }
+        .btn-group button { 
+            flex: 1; 
+            padding: 8px; 
+            cursor: pointer; 
+            border: none; 
+            border-radius: 6px; 
+            font-weight: 700; 
+            font-size: 12px; 
+            transition: all 0.15s ease;
+        }
+        #apply { 
+            background: #C8A951; 
+            color: #18181B; 
+            font-weight: 700; 
+            border: 1px solid #B6933A; 
+        }
+        #apply:hover { background: #B6933A; color: #FFFFFF; }
+        #reset { 
+            background: #F4F4F5; 
+            color: #52525B; 
+            border: 1px solid #E4E4E7; 
+        }
+        #reset:hover { background: #E4E4E7; }
+
+        .sso-btn { 
+            display: block; 
+            text-align: center; 
+            background: #C8A951; 
+            color: #18181B; 
+            text-decoration: none; 
+            padding: 8px 10px; 
+            border-radius: 6px; 
+            font-size: 12px; 
+            font-weight: 700; 
+            margin-top: 6px; 
+            border: 1px solid #B6933A; 
+            cursor: pointer; 
+            transition: all 0.15s ease;
+        }
+        .sso-btn:hover { background: #B6933A; color: #FFFFFF; }
+
+        .signout-btn {
+            display: none;
+            width: 100%;
+            margin-top: 8px;
+            cursor: pointer;
+            background: #FEF2F2;
+            color: #DC2626;
+            border: 1px solid #FECACA;
+            padding: 7px 10px;
+            border-radius: 6px;
+            font-size: 11px;
+            font-weight: 700;
+            text-align: center;
+            transition: all 0.15s ease;
+        }
+        .signout-btn:hover:not(:disabled) {
+            background: #FEE2E2;
+            border-color: #F87171;
+        }
+        .signout-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .reclaim-btn { 
+            display: none; 
+            width: 100%; 
+            margin-top: 6px; 
+            text-align: center; 
+            background: #DC2626; 
+            color: #FFFFFF; 
+            border: none; 
+            padding: 7px 10px; 
+            border-radius: 6px; 
+            font-size: 11px; 
+            font-weight: 700; 
+            cursor: pointer; 
+            transition: background 0.15s ease;
+        }
+        .reclaim-btn:hover { background: #B91C1C; }
+
+        .portal-link { 
+            display: block; 
+            text-align: center; 
+            font-size: 11px; 
+            font-weight: 600; 
+            color: #8E6C20; 
+            text-decoration: none; 
+            margin-top: 10px; 
+        }
+        .portal-link:hover { text-decoration: underline; }
+
+        /* Notification Toast */
+        .toast {
+            display: none;
+            background: #18181B;
+            color: #FFFFFF;
+            font-size: 11px;
+            font-weight: 600;
+            padding: 6px 10px;
+            border-radius: 6px;
+            text-align: center;
+            margin-bottom: 10px;
+            transition: opacity 0.2s ease;
+        }
+    </style>
+</head>
+<body>
+    <div id="status_toast" class="toast"></div>
+
+    <div class="header">
+        <div style="display: flex; align-items: center; gap: 6px;">
+            <h3>HIFY Nexus Pro</h3>
+            <span class="version-badge">v1.9.0</span>
+        </div>
+        <span id="account_badge" class="badge badge-unlinked">Checking...</span>
+    </div>
+
+    <div class="account-card">
+        <div id="account_email" class="email">Loading account status...</div>
+        <div id="account_meta" class="meta">
+            <span id="seat_info">Device Seat: 1/1</span>
+            <span id="expiry_info"></span>
+        </div>
+
+        <button id="reclaim_seat_btn" type="button" class="reclaim-btn">🔄 Reclaim Seat on This Device</button>
+        <button id="sso_link_btn" type="button" class="sso-btn" style="width: 100%; border: none;">⚡ Sign in with Google (1-Click SSO)</button>
+        <button id="unlink_btn" type="button" class="signout-btn">Sign Out / Unlink Extension</button>
+    </div>
+
+    <div class="section-title">Screener Ratio Thresholds</div>
+    <div class="row"><label>Stock P/E Max</label><input type="number" id="pe_max"></div>
+    <div class="row"><label>ROCE/ROE Min %</label><input type="number" id="roce_min"></div>
+    <div class="row"><label>Debt/Equity Max</label><input type="number" id="debt_max" step="0.01"></div>
+    <div class="row"><label>Pledge Max %</label><input type="number" id="pledge_max"></div>
+    <div class="row"><label>Public Holding Max %</label><input type="number" id="public_max"></div>
+    <div class="row"><label>52w High Red %</label><input type="number" id="high_red"></div>
+    <div class="row"><label>52w High Yellow %</label><input type="number" id="high_yellow"></div>
+    <div class="row"><label>200 SMA Green %</label><input type="number" id="sma_dark"></div>
+    <div class="row"><label>ATH Yellow %</label><input type="number" id="ath_yellow"></div>
+    <div class="row"><label>ATH Green %</label><input type="number" id="ath_green"></div>
+    
+    <div class="btn-group">
+        <button id="reset" type="button">Reset</button>
+        <button id="apply" type="button">Apply Changes</button>
+    </div>
+
+    <a id="portal_link" href="#" target="_blank" class="portal-link">Open HIFY Nexus Portal ↗</a>
+
+    <script src="config.js"></script>
+    <script src="popup.js"></script>
+</body>
+</html>
