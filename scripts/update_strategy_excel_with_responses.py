@@ -1,9 +1,10 @@
+from pathlib import Path
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
 def update_excel_responses():
-    excel_path = r"D:\AI Projects\hify-nexus\dev1\tools\tradingview\HIFY_Fundamental_Strategy_Filters.xlsx"
+    excel_path = Path(__file__).resolve().parent / ".." / "docs" / "HIFY_Fundamental_Strategy_Filters.xlsx"
     wb = openpyxl.load_workbook(excel_path)
 
     header_font = Font(name="Segoe UI", size=10, bold=True, color="FFFFFF")

@@ -34,11 +34,11 @@ const path = require('path');
 
 console.log('🧪 Starting HIFY Scanner Strategies Unit Test Suite (v1.9.0)...');
 
-const contentCode = fs.readFileSync(path.join(__dirname, 'extension', 'content.js'), 'utf8');
-const bgCode = fs.readFileSync(path.join(__dirname, 'extension', 'background.js'), 'utf8');
-const bridgeCode = fs.readFileSync(path.join(__dirname, 'extension', 'hify_bridge.js'), 'utf8');
-const configCode = fs.readFileSync(path.join(__dirname, 'extension', 'config.js'), 'utf8');
-const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, 'extension', 'manifest.json'), 'utf8'));
+const contentCode = fs.readFileSync(path.join(__dirname, '..', 'extension', 'content.js'), 'utf8');
+const bgCode = fs.readFileSync(path.join(__dirname, '..', 'extension', 'background.js'), 'utf8');
+const bridgeCode = fs.readFileSync(path.join(__dirname, '..', 'extension', 'hify_bridge.js'), 'utf8');
+const configCode = fs.readFileSync(path.join(__dirname, '..', 'extension', 'config.js'), 'utf8');
+const manifest = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'extension', 'manifest.json'), 'utf8'));
 
 // 1. Verify Manifest version and host permissions
 assert.strictEqual(manifest.version, '1.9.0', 'Manifest version must be 1.9.0');

@@ -1,8 +1,9 @@
+from pathlib import Path
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 
 def update_us_drawdowns():
-    excel_path = r"D:\AI Projects\hify-nexus\dev1\tools\tradingview\HIFY_Fundamental_Strategy_Filters.xlsx"
+    excel_path = Path(__file__).resolve().parent / ".." / "docs" / "HIFY_Fundamental_Strategy_Filters.xlsx"
     wb = openpyxl.load_workbook(excel_path)
     ws = wb["1_Must_Have_Conditions"]
 

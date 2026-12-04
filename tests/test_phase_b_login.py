@@ -4,9 +4,10 @@ Automated Test for Phase B - TEST_04 Reviewer Portal Login & Token Handoff
 import os
 import sys
 import time
+from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-ext_path = os.path.abspath('tools/tradingview/extension')
+ext_path = str((Path(__file__).resolve().parent / '..' / 'extension').resolve())
 print("Launching Chromium with extension from:", ext_path)
 
 with sync_playwright() as p:

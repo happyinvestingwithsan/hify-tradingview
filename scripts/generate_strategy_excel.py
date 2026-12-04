@@ -1,3 +1,4 @@
+from pathlib import Path
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
@@ -600,7 +601,7 @@ def build_workbook():
         ws_master.column_dimensions[col_letter].width = width
 
     # Save to workspace
-    output_path = r"D:\AI Projects\hify-nexus\dev1\tools\tradingview\HIFY_Fundamental_Strategy_Filters.xlsx"
+    output_path = Path(__file__).resolve().parent / ".." / "docs" / "HIFY_Fundamental_Strategy_Filters.xlsx"
     wb.save(output_path)
     print(f"Successfully generated Excel workbook at: {output_path}")
 

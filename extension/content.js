@@ -1,7 +1,7 @@
 (function () {
     'use strict';
 
-    const EXT_VER = (typeof HIFY_EXTENSION_VERSION !== 'undefined') ? HIFY_EXTENSION_VERSION : '1.9.0';
+    const EXT_VER = (typeof HIFY_EXTENSION_VERSION !== 'undefined') ? HIFY_EXTENSION_VERSION : '1.9.1';
     console.log(`%c[HIFY NEXUS PRO] Extension Loaded — v${EXT_VER}`, 'background: #C8A951; color: #18181B; font-weight: bold; padding: 4px 8px; border-radius: 4px;');
 
     // Double-injection guard for instant dynamic injection & hot refresh
@@ -1703,8 +1703,8 @@
             if (typeof window.renderStockList === 'function') {
                 window.renderStockList(document.getElementById('hify-filter-input')?.value || '', true);
             }
-            if (typeof window.updateDrawerActiveStock === 'function' && currentActiveTicker) {
-                window.updateDrawerActiveStock(currentActiveTicker);
+            if (typeof window.updateDrawerActiveStock === 'function' && (manualSelectedCanonical || currentActiveTicker)) {
+                window.updateDrawerActiveStock(manualSelectedCanonical || currentActiveTicker);
             }
         } catch (e) {
             console.warn('[HIFY TV] Error in fetchSingleStockFinancials:', e);
@@ -1809,8 +1809,8 @@
                     if (Array.isArray(rows) && rows.length > 0) {
                         storeParsedScannerRows(rows, isUs);
                         patchTickerListDOMPreservingScroll();
-                        if (typeof window.updateDrawerActiveStock === 'function' && currentActiveTicker) {
-                            window.updateDrawerActiveStock(currentActiveTicker);
+                        if (typeof window.updateDrawerActiveStock === 'function' && (manualSelectedCanonical || currentActiveTicker)) {
+                            window.updateDrawerActiveStock(manualSelectedCanonical || currentActiveTicker);
                         }
                     }
                 }
@@ -1828,8 +1828,8 @@
             isFetchingFinancials = false;
             updateFilterStatusUI();
             patchTickerListDOMPreservingScroll();
-            if (typeof window.updateDrawerActiveStock === 'function' && currentActiveTicker) {
-                window.updateDrawerActiveStock(currentActiveTicker);
+            if (typeof window.updateDrawerActiveStock === 'function' && (manualSelectedCanonical || currentActiveTicker)) {
+                window.updateDrawerActiveStock(manualSelectedCanonical || currentActiveTicker);
             }
             if (pendingFinancialsList && pendingFinancialsList.length > 0) {
                 const nextList = pendingFinancialsList;
@@ -3163,22 +3163,11 @@
             'SP', 'DJ', 'ICE', 'OANDA', 'FOREXCOM', 'BINANCE', 'FX_IDC'
         ];
 
-        // 1. URL query param (e.g. ?symbol=MCX:GOLD1! or ?symbol=NSE:CNXMETAL or ?symbol=TVC:GOLD or ?symbol=OANDA:XAUUSD)
-        try {
-            const urlParams = new URLSearchParams(window.location.search);
-            const symParam = urlParams.get('symbol');
-            if (symParam && symParam.includes(':')) {
-                const parts = symParam.trim().toUpperCase().split(':');
-                exchange = parts[0];
-                rawTicker = parts.slice(1).join(':');
-                symbol = `${exchange}:${rawTicker}`;
-            }
-        } catch (e) {}
-
-        // 2. Document title (TradingView's native Single Source of Truth for exact ticker & price)
+        // 1. Document title (TradingView's native Single Source of Truth for exact ticker & price)
         // Format: "<TICKER> <PRICE> <CURRENCY> — TradingView"
         // e.g. "CNXMETAL 9,450.30 INR — TradingView" or "GOLD1! 130,319.00 INR — TradingView" or "GOLD 3,747.63 USD — TradingView" or "XAUUSD 3,748.01 USD — TradingView"
         let titleCurrency = '';
+        let tickerFromTitle = false;
         try {
             if (document.title) {
                 const m = document.title.trim().match(/^([A-Z0-9_&!:-]+)\s+([\d,]+(?:\.\d+)?)\s+([A-Z]{3})/i);
@@ -3190,6 +3179,7 @@
                         close = titlePrice;
                     }
                     if (!rawTicker) {
+                        tickerFromTitle = true;
                         if (titleTicker.includes(':')) {
                             const tp = titleTicker.split(':');
                             exchange = tp[0];
@@ -3202,7 +3192,7 @@
             }
         } catch (e) {}
 
-        // 3. Header toolbar symbol button fallback (e.g. "CNXMETAL", "GOLD1!", "GOLD", "XAUUSD")
+        // 2. Header toolbar symbol button fallback (always reflects the active chart pane)
         try {
             if (!rawTicker) {
                 const searchBtn = document.querySelector('#header-toolbar-symbol-search') ||
@@ -3223,43 +3213,46 @@
             }
         } catch (e) {}
 
-        // 4. Chart Legend series item & live quote metrics
+        // 3. Chart Legend series item & live quote metrics (prefer active pane if multi-pane)
         try {
             const legendSeries = document.querySelector('[data-name="legend-series-item"]') ||
                                  document.querySelector('[class*="legendMainSourceTitle-"]') ||
                                  document.querySelector('div[class*="legend-"]');
             if (legendSeries) {
                 const legendText = (legendSeries.innerText || legendSeries.textContent || '').trim();
+                const legendMatchesActiveTicker = !rawTicker || legendText.toUpperCase().includes(rawTicker);
 
-                // Extract live OHLC and change metrics:
-                const cMatch = legendText.match(/C\s*([\d,]+(?:\.\d+)?)/i);
-                if (cMatch) close = parseFloat(cMatch[1].replace(/,/g, ''));
+                if (legendMatchesActiveTicker) {
+                    // Extract live OHLC and change metrics only when legend belongs to active ticker:
+                    const cMatch = legendText.match(/C\s*([\d,]+(?:\.\d+)?)/i);
+                    if (cMatch) close = parseFloat(cMatch[1].replace(/,/g, ''));
 
-                const hMatch = legendText.match(/H\s*([\d,]+(?:\.\d+)?)/i);
-                if (hMatch) high = parseFloat(hMatch[1].replace(/,/g, ''));
+                    const hMatch = legendText.match(/H\s*([\d,]+(?:\.\d+)?)/i);
+                    if (hMatch) high = parseFloat(hMatch[1].replace(/,/g, ''));
 
-                const lMatch = legendText.match(/L\s*([\d,]+(?:\.\d+)?)/i);
-                if (lMatch) low = parseFloat(lMatch[1].replace(/,/g, ''));
+                    const lMatch = legendText.match(/L\s*([\d,]+(?:\.\d+)?)/i);
+                    if (lMatch) low = parseFloat(lMatch[1].replace(/,/g, ''));
 
-                const chgMatch = legendText.match(/([+-]?[\d,]+(?:\.\d+)?)\s*\(([+-]?[\d.]+)%\)/);
-                if (chgMatch) {
-                    change = parseFloat(chgMatch[1].replace(/,/g, ''));
-                    changePct = parseFloat(chgMatch[2]);
-                }
+                    const chgMatch = legendText.match(/([+-]?[\d,]+(?:\.\d+)?)\s*\(([+-]?[\d.]+)%\)/);
+                    if (chgMatch) {
+                        change = parseFloat(chgMatch[1].replace(/,/g, ''));
+                        changePct = parseFloat(chgMatch[2]);
+                    }
 
-                // If exchange still not detected, search legend elements
-                if (!exchange) {
-                    const allSpans = Array.from(legendSeries.querySelectorAll('div, span, button')).map(el => (el.textContent || '').trim().toUpperCase());
-                    for (const s of allSpans) {
-                        if (KNOWN_EXCHANGES.includes(s)) {
-                            exchange = s;
-                            break;
-                        } else if (s === 'S&P') {
-                            exchange = 'SP';
-                            break;
-                        } else if (s === 'DOW') {
-                            exchange = 'DJ';
-                            break;
+                    // If exchange still not detected, search legend elements
+                    if (!exchange) {
+                        const allSpans = Array.from(legendSeries.querySelectorAll('div, span, button')).map(el => (el.textContent || '').trim().toUpperCase());
+                        for (const s of allSpans) {
+                            if (KNOWN_EXCHANGES.includes(s)) {
+                                exchange = s;
+                                break;
+                            } else if (s === 'S&P') {
+                                exchange = 'SP';
+                                break;
+                            } else if (s === 'DOW') {
+                                exchange = 'DJ';
+                                break;
+                            }
                         }
                     }
                 }
@@ -3284,6 +3277,21 @@
                 }
             }
         } catch (e) {}
+
+        // 4. Last-resort URL query param fallback (only if title, toolbar, and legend all yielded nothing;
+        // TradingView does NOT update ?symbol= on in-chart switches, so URL param goes stale after switching).
+        if (!rawTicker) {
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                const symParam = urlParams.get('symbol');
+                if (symParam && symParam.includes(':')) {
+                    const parts = symParam.trim().toUpperCase().split(':');
+                    exchange = parts[0];
+                    rawTicker = parts.slice(1).join(':');
+                    symbol = `${exchange}:${rawTicker}`;
+                }
+            } catch (e) {}
+        }
 
         // 5. Precise exchange resolution - Never Commonize Distinct Instruments
         if (rawTicker) {
@@ -6763,10 +6771,10 @@
                                 <div class="hify-version-card-title">
                                     <span class="hify-version-gold-bolt">⚡</span>
                                     <span class="hify-version-card-name">HIFY Nexus Pro</span>
-                                    <span class="hify-version-card-pill">v1.9.0</span>
+                                    <span class="hify-version-card-pill">v1.9.1</span>
                                 </div>
                                 <div class="hify-version-card-meta">
-                                    <span>Built: Nov 26, 2026 22:36</span>
+                                    <span>Built: Dec 12, 2026 05:00 AM</span>
                                 </div>
                             </div>
                             <div class="hify-version-card-right">
@@ -7159,7 +7167,7 @@
                     <div class="hify-title-row" style="display: flex; align-items: center; gap: 4px;">
                         <span style="color: #C8A951; font-weight: 800; font-size: 13px;">⚡</span>
                         <span style="font-weight: 700; font-size: 12px; color: #18181B; letter-spacing: -0.2px;">HIFY</span>
-                        <span class="hify-version-badge" style="font-size: 9px; background: rgba(200, 169, 81, 0.18); color: #8E6C20; border: 1px solid rgba(200, 169, 81, 0.4); padding: 1px 4px; border-radius: 3px; font-weight: 700; margin-left: 2px;">v1.9.0</span>
+                        <span class="hify-version-badge" style="font-size: 9px; background: rgba(200, 169, 81, 0.18); color: #8E6C20; border: 1px solid rgba(200, 169, 81, 0.4); padding: 1px 4px; border-radius: 3px; font-weight: 700; margin-left: 2px;">v1.9.1</span>
                     </div>
                 </div>
                 <div class="hify-header-controls">

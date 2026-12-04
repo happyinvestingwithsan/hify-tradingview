@@ -5,14 +5,17 @@ import time
 import urllib.request
 import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
+ROOT_DIR = Path(__file__).resolve().parent.parent
+
 print("Starting US Stock Organizer Pipeline...", flush=True)
 
 # 1. Parse US_STOCKS_MAP from config.js
-config_path = r'tools\tradingview\extension\config.js'
+config_path = ROOT_DIR / 'extension' / 'config.js'
 us_map = {}
 with open(config_path, 'r', encoding='utf-8') as f:
     cfg = f.read()
@@ -131,7 +134,7 @@ all_tickers = sorted(set(list(us200_dict.keys()) + list(vijaya_dict.keys())))
 print(f"Total Combined Unique US Tickers: {len(all_tickers)}", flush=True)
 
 # 5. Metadata Resolution (Threaded fast fetch)
-api_cache_file = r'tools\tradingview\us_stock_details_cache.json'
+api_cache_file = ROOT_DIR / 'data' / 'us_stock_details_cache.json'
 api_cache = {}
 if os.path.exists(api_cache_file):
     try:
@@ -436,12 +439,12 @@ output_excel_path = r'd:\AI Projects\priorities-of-my-life-mytrades\US_Master_St
 out_wb.save(output_excel_path)
 print(f"Master Excel Saved: {output_excel_path}", flush=True)
 
-dev1_excel_path = r'tools\tradingview\US_Master_Stock_Universe.xlsx'
+dev1_excel_path = ROOT_DIR / 'data' / 'US_Master_Stock_Universe.xlsx'
 out_wb.save(dev1_excel_path)
 print(f"Dev1 Copy Saved: {dev1_excel_path}", flush=True)
 
 # 8. Generate Ready-to-Use TradingView Watchlists (JSON & Presets)
-watchlists_dir = r'tools\tradingview\watchlists'
+watchlists_dir = ROOT_DIR / 'data' / 'watchlists'
 os.makedirs(watchlists_dir, exist_ok=True)
 
 watchlists_export = {

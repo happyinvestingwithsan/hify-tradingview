@@ -1,63 +1,43 @@
-# TradingView Unlimited Watchlists (Tampermonkey Integration)
+# HIFY Nexus Pro — TradingView & Screener Extension
 
-This script removes TradingView's free watchlist restrictions (no 30-stock limit, unlimited watchlists) while **preserving 100% of your drawings, indicator templates, and cloud layout**.
-
----
-
-## 🚀 How to Test It Right Now (Takes 60 Seconds)
-
-### Step 1: Install Tampermonkey
-If you don't already have Tampermonkey installed in your browser (Chrome, Brave, Edge, or Firefox):
-* Install from: [tampermonkey.net](https://www.tampermonkey.net/) or from the Chrome Web Store.
-
-### Step 2: Add the Script
-1. Click the **Tampermonkey icon** in your browser toolbar -> select **"Create a new script..."**.
-2. Select all existing text and delete it.
-3. Open [`tv_custom_watchlist.user.js`](file:///D:/AI%20Projects/hify-nexus/dev3/tradingview/tv_custom_watchlist.user.js).
-4. Copy the entire contents and paste it into the Tampermonkey editor.
-5. Press `Ctrl + S` (or `File > Save`) to save.
-
-### Step 3: Test on TradingView
-1. Open any chart on TradingView: [https://www.tradingview.com/chart/](https://www.tradingview.com/chart/)
-2. You will see a blue **📋 button** on the top right edge of your screen.
-3. Click the button (or press `Alt + W`) to open your **HIFY Watchlists** panel.
-4. Click on any stock:
-   * It instantly switches the chart to that ticker!
-   * **Notice:** Your drawings, indicators, and chart layout stay completely intact and synced to your TradingView account.
+Chrome/Edge Manifest V3 extension (`extension/`, v1.9.1) providing unlimited TradingView watchlists, zero-flicker chart switching with drawing preservation, fundamental visualizers, and dual-market (India/US) strategy scanners.
 
 ---
 
-## ⚙️ How to Configure Your 4 Watchlists in Code
+## Folder Structure
 
-Open [`tv_custom_watchlist.user.js`](file:///D:/AI%20Projects/hify-nexus/dev3/tradingview/tv_custom_watchlist.user.js) and edit lines 23–48:
-
-```javascript
-const CODE_WATCHLISTS = {
-    "Watchlist 1 - Large Cap Core": [
-        "NSE:RELIANCE", "NSE:TCS", "NSE:HDFCBANK", ... // Add 30, 50, 100+ stocks here
-    ],
-    "Watchlist 2 - Momentum & Breakouts": [
-        "NSE:TRENT", "NSE:DIXON", ...
-    ],
-    "Watchlist 3 - High Conviction Swing": [
-        "NSE:TATAPOWER", "NSE:IRFC", ...
-    ],
-    "Watchlist 4 - Sector Radar & Indices": [
-        "NSE:NIFTY", "NSE:BANKNIFTY", ...
-    ]
-};
-```
-
-> **Tip:** If you already have your list of stocks, you can paste them comma-separated or one by one. If you update the code, simply click the **↺ (Reset)** button in the sidebar header to reload your code defaults into your browser.
+| Folder | Purpose |
+| :--- | :--- |
+| `extension/` | **Sole folder uploaded to Chrome Web Store or loaded unpacked in Chrome/Edge.** |
+| `tests/` | Node.js adversarial QA & unit tests (`run_all_qa_tests.js`) + 60 manual QA procedures (`tests/procedures/`). |
+| `scripts/` | Browser launch helpers (`launch_tradingview_chrome.bat`, `launch_tradingview_edge.bat`) & Python data scripts. |
+| `docs/` | Architecture docs, `EXTENSION_CODE_MAP.md`, `IMPLEMENTATION_PLAN.md`, `PROGRESS_LOG.md`. |
+| `data/` | Master watchlist JSONs and US stock universe Excel/cache inputs. |
+| `store_assets/` | Chrome Web Store screenshots, icons, and promo tile generators. |
+| `archive/` | Local release zips (`archive/releases/`), version snapshots (`archive/versions/`), and backups (git-ignored). |
+| `agents/` & `.agents/` | Tailored AI agent workflow (`agents/WORKFLOW.md`) and 12 specialist skills (`.agents/skills/`). |
 
 ---
 
-## 🛠️ Features Included in the Sidebar
+## Quick Commands
 
-* **Dropdown Selector:** Seamlessly switch between all your watchlists.
-* **+ New Button:** Create a brand new custom watchlist directly from the UI without touching code.
-* **🗑️ Trash Button:** Delete unwanted watchlists.
-* **🔍 Instant Filter:** Filter stocks in real time as you type (great when you have 100+ stocks).
-* **Batch Stock Adder:** Paste `RELIANCE, TCS, INFY` into the bottom input to add multiple stocks at once.
-* **Remove Stock (`×`):** Hover over any stock to remove it.
-* **Hot-key Toggle:** Press `Alt + W` at any time to toggle the drawer open or closed.
+* **Load Extension in Chrome / Edge (Unpacked):**
+  * Load `D:\AI Projects\Trading Log\tradingview\extension\` in `chrome://extensions` (Developer Mode), or run:
+    ```bat
+    scripts\launch_tradingview_chrome.bat
+    scripts\launch_tradingview_edge.bat
+    ```
+* **Syntax Check (`extension/*.js`):**
+  ```powershell
+  Get-ChildItem extension\*.js | ForEach-Object { node -c $_.FullName }
+  ```
+* **Run QA Test Suite:**
+  ```powershell
+  node tests\run_all_qa_tests.js
+  ```
+
+---
+
+## AI Agent Framework
+
+Start every AI-assisted task by reading [`GEMINI.md`](file:///D:/AI%20Projects/Trading%20Log/tradingview/GEMINI.md), [`agents/WORKFLOW.md`](file:///D:/AI%20Projects/Trading%20Log/tradingview/agents/WORKFLOW.md), and lines `1–80` of [`docs/PROGRESS_LOG.md`](file:///D:/AI%20Projects/Trading%20Log/tradingview/docs/PROGRESS_LOG.md).

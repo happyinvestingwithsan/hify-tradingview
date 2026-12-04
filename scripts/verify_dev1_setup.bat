@@ -6,8 +6,8 @@ echo        HIFY NEXUS DEV1 WORKTREE AND EXTENSION HEALTH CHECK
 echo ================================================================
 echo.
 
-set DEV1_DIR=D:\AI Projects\hify-nexus\dev1
-set EXT_DIR=%DEV1_DIR%\tools\tradingview\extension
+set DEV1_DIR=%~dp0..
+set EXT_DIR=%~dp0..\extension
 
 :: 1. Check directory
 if exist "%DEV1_DIR%" (
@@ -52,7 +52,7 @@ for %%f in (manifest.json config.js content.js background.js screener_content.js
 :: 4. Check Launch Scripts
 echo.
 echo Checking Launch Scripts:
-if exist "%DEV1_DIR%\tools\tradingview\launch_tradingview_chrome.bat" (
+if exist "%~dp0launch_tradingview_chrome.bat" (
     echo   [PASS] launch_tradingview_chrome.bat ready
 ) else (
     echo   [FAIL] launch_tradingview_chrome.bat missing!

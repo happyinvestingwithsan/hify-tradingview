@@ -20,7 +20,7 @@ console.log('\n======================================================');
 console.log('--- RUNNING TEST SUITE: PHASE 2C STARTUP & RELOAD ---');
 console.log('======================================================\n');
 
-const contentJsSource = fs.readFileSync(path.join(__dirname, 'extension', 'content.js'), 'utf8');
+const contentJsSource = fs.readFileSync(path.join(__dirname, '..', 'extension', 'content.js'), 'utf8');
 
 // Helper to create a mock DOM environment
 function createMockEnvironment(options = {}) {

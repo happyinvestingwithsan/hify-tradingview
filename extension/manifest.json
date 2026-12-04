@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "HIFY Nexus Pro for TradingView & Screener",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "TradingView watchlists, financial visualizer & valuation tools for Indian and US equities across Screener & StockAnalysis.",
   "permissions": ["storage", "scripting", "alarms"],
   "icons": {

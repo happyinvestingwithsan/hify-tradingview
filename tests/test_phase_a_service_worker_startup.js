@@ -10,8 +10,8 @@ console.log('\n=================================================================
 console.log('--- RUNNING TEST: TEST_03 SERVICE WORKER STARTUP & LOCALHOST PURGE ---');
 console.log('========================================================================\n');
 
-const configJsSource = fs.readFileSync(path.join(__dirname, 'extension', 'config.js'), 'utf8');
-const backgroundJsSource = fs.readFileSync(path.join(__dirname, 'extension', 'background.js'), 'utf8');
+const configJsSource = fs.readFileSync(path.join(__dirname, '..', 'extension', 'config.js'), 'utf8');
+const backgroundJsSource = fs.readFileSync(path.join(__dirname, '..', 'extension', 'background.js'), 'utf8');
 
 function runServiceWorkerTest({ initialStorage = {}, triggerEvent = 'onInstalled' } = {}) {
     const storageStore = new Map(Object.entries(initialStorage));

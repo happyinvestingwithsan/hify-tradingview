@@ -21,9 +21,9 @@ console.log('\n=================================================================
 console.log('--- RUNNING ALL 8 LIFECYCLE & ENTITLEMENT TESTS ---');
 console.log('========================================================================\n');
 
-const configJsSource = fs.readFileSync(path.join(__dirname, 'extension', 'config.js'), 'utf8');
-const contentJsSource = fs.readFileSync(path.join(__dirname, 'extension', 'content.js'), 'utf8');
-const bridgeJsSource = fs.readFileSync(path.join(__dirname, 'extension', 'hify_bridge.js'), 'utf8');
+const configJsSource = fs.readFileSync(path.join(__dirname, '..', 'extension', 'config.js'), 'utf8');
+const contentJsSource = fs.readFileSync(path.join(__dirname, '..', 'extension', 'content.js'), 'utf8');
+const bridgeJsSource = fs.readFileSync(path.join(__dirname, '..', 'extension', 'hify_bridge.js'), 'utf8');
 
 function createMockJwt(uid, email, expOffsetSec = 3600) {
     const header = Buffer.from(JSON.stringify({ alg: 'HS256', typ: 'JWT' })).toString('base64').replace(/=/g, '');

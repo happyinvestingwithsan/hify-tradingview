@@ -8,7 +8,7 @@
  */
 const HIFY_PORTAL_URL = 'https://www.happy-investing.in';
 const HIFY_BACKEND_API_URL = 'https://hify-backend-198420183028.us-central1.run.app/api';
-const HIFY_EXTENSION_VERSION = '1.9.0';
+const HIFY_EXTENSION_VERSION = '1.9.1';
 const HIFY_BUILD_DATE = 'Nov 26, 2026 22:36';
 
 /**
